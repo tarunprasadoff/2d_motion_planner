@@ -1,0 +1,43 @@
+{
+  "num_waypoints": 6,
+  "success": true,
+  "total_distance_m": 1287.3344001986682,
+  "waypoints": [
+    {
+      "altitude": 30.0,
+      "heading": 5.990275017085934,
+      "latitude": 32.74755885832595,
+      "longitude": -116.04752601164594
+    },
+    {
+      "altitude": 30.0,
+      "heading": 7.071932218736223,
+      "latitude": 32.7514150980918,
+      "longitude": -116.04704489925173
+    },
+    {
+      "altitude": 30.0,
+      "heading": 17.81207093436076,
+      "latitude": 32.75155902544787,
+      "longitude": -116.0470236695414
+    },
+    {
+      "altitude": 30.0,
+      "heading": 7.072877575010905,
+      "latitude": 32.75476797065838,
+      "longitude": -116.04579780829414
+    },
+    {
+      "altitude": 30.0,
+      "heading": 3.372163832199041,
+      "latitude": 32.75491189809151,
+      "longitude": -116.04577657570546
+    },
+    {
+      "altitude": 30.0,
+      "heading": 3.372163832199041,
+      "latitude": 32.7589441961389,
+      "longitude": -116.04549407958987
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "num_waypoints": 2,
+  "success": true,
+  "total_distance_m": 34.75367347458713,
+  "waypoints": [
+    {
+      "altitude": 29.9,
+      "heading": -136.27540407898726,
+      "latitude": 32.7477997570482,
+      "longitude": -116.04796771336981
+    },
+    {
+      "altitude": 30.0,
+      "heading": -136.27540407898726,
+      "latitude": 32.747573888339474,
+      "longitude": -116.04822456836702
+    }
+  ]
+}
